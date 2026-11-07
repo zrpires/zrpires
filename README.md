@@ -4,7 +4,7 @@
 
 <p align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&pause=1000&color=8A2BE2&center=true&vCenter=true&random=false&width=900&lines=Ol%C3%A1%2C+me+chamo+Jos%C3%A9+Rafael+%F0%9F%91%8B;Desenvolvedor+.NET;Criador+de+Conte%C3%BAdo;Streamer+na+Twitch+%7C+YouTube+%7C+Kick;Seja+bem-vindo+ao+meu+GitHub!" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&pause=1000&color=8A2BE2&center=true&vCenter=true&random=false&width=900&lines=Ol%C3%A1%2C+me+chamo+Jos%C3%A9+Rafael+%F0%9F%91%8B;Desenvolvedor+Full-Stack;Seja+bem-vindo+ao+meu+GitHub!" />
 
 </p>
 
